@@ -34,11 +34,11 @@ agent.print.example.com {
 Set `public_api_url` and `public_agent_url` to those HTTPS origins. Keep the
 gRPC proxy idle timeout longer than the 15-second heartbeat interval.
 
-For direct use by the standalone label-editor PWA, add its exact HTTPS origin
+For direct use by the standalone MakersBrain Studio PWA, add its exact HTTPS origin
 to the owner-only TOML config. Wildcards are not accepted:
 
 ```toml
-cors_origins = ["https://labels.example.com"]
+cors_origins = ["https://studio.example.com"]
 ```
 
 The browser may then call the JSON endpoint with `Authorization`,
